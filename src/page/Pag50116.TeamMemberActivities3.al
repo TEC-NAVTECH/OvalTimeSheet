@@ -1,13 +1,4 @@
-namespace Microsoft.RoleCenters;
-using Microsoft.Projects.TimeSheet;
-using System.Security.User;
-using Microsoft.Projects.Resources.Resource;
-using System;
-using System.Environment.Configuration;
-#if not CLEAN28
-using System.Feedback;
-#endif
-using System.Telemetry;
+
 page 50116 "Team Member Activities3"
 {
     Caption = 'Self-Service';
