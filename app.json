@@ -3,7 +3,7 @@
   "name": "Time Sheet Modification",
   "publisher": "Tectura_VJ22",
   "description": "Created Monthly time sheet page and manager time sheet page",
-  "version": "1.0.0.59",
+  "version": "1.0.0.60",
   "runtime": "13.0",
   "target": "Cloud",
   "application": "29.0.0.0",
